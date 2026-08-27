@@ -1,14 +1,11 @@
 {
   "TEST_ESP32_01": {
-    "device_type": "home_automation",
-    "subscription_status": "active",
-    "owner": "Zulfkar_Master",
-    "allowed_pins": ["A", "B", "C", "D", "E", "F"]
-  },
-  "ROBO_PET_01": {
-    "device_type": "robo_pet",
-    "subscription_status": "active",
-    "owner": "Client_Demo",
-    "allowed_actions": ["walk", "bark", "speak"]
+    "device_type": "jupiter_zx_bike",
+    "owner": "Saiyyad Zulfkar Hussain",
+    "vehicle_name": "TVS Jupiter ZX",
+    "model_year": "2019",
+    "engine_specs": "98cc 4-Stroke Engine",
+    "odometer": "~95,000 KM",
+    "subscription_status": "active"
   }
 }
