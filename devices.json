@@ -1,0 +1,14 @@
+{
+  "TEST_ESP32_01": {
+    "device_type": "home_automation",
+    "subscription_status": "active",
+    "owner": "Zulfkar_Master",
+    "allowed_pins": ["A", "B", "C", "D", "E", "F"]
+  },
+  "ROBO_PET_01": {
+    "device_type": "robo_pet",
+    "subscription_status": "active",
+    "owner": "Client_Demo",
+    "allowed_actions": ["walk", "bark", "speak"]
+  }
+}
